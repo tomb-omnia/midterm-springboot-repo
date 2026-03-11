@@ -12,7 +12,7 @@ pipeline {
     stages {
         stage('Checkout Source Code') {
             steps {
-                git branch: 'main', url: 'https://github.com/kevinli-webbertech/gs-spring-boot.git'
+                git branch: 'main', url: 'https://github.com/tomb-omnia/midterm-springboot-repo.git'
             }
         }
 
